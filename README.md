@@ -1,6 +1,6 @@
-# LN_Currency_Bot — Telegram Currency Rates Bot
+# ld-currency-bot — Telegram Currency Rates Bot
 
-LN_Currency_Bot is a lightweight Telegram bot that provides up-to-date foreign exchange rates directly in chat. It's built to be easy to run locally or deploy to a small server.
+ld-currency-bot is a lightweight Telegram bot that provides up-to-date foreign exchange rates directly in chat. It's built to be easy to run locally or deploy to a small server.
 
 ## Features
 - Fast lookups for common currencies (USD, EUR, etc.)
